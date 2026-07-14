@@ -11,7 +11,7 @@ def bubble_sort(arr):
             break
     return arr
 
-
+#tianjia zhushi 
 if __name__ == "__main__":
     data = [64, 34, 25, 12, 22, 11, 90]
     print("排序前:", data)
